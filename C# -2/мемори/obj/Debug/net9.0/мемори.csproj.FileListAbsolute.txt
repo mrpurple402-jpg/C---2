@@ -1,0 +1,14 @@
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.GeneratedMSBuildEditorConfig.editorconfig
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.AssemblyInfoInputs.cache
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.AssemblyInfo.cs
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.csproj.CoreCompileInputs.cache
+D:\проекты\C# -2\мемори\bin\Debug\net9.0\мемори.exe
+D:\проекты\C# -2\мемори\bin\Debug\net9.0\мемори.deps.json
+D:\проекты\C# -2\мемори\bin\Debug\net9.0\мемори.runtimeconfig.json
+D:\проекты\C# -2\мемори\bin\Debug\net9.0\мемори.dll
+D:\проекты\C# -2\мемори\bin\Debug\net9.0\мемори.pdb
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.dll
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\refint\мемори.dll
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.pdb
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\мемори.genruntimeconfig.cache
+D:\проекты\C# -2\мемори\obj\Debug\net9.0\ref\мемори.dll
